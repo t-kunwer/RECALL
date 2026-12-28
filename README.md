@@ -4,6 +4,10 @@
 
 Recall lets you manage your notes directly from the terminal. No complicated interface, no unnecessary features, just a lightweight tool that keeps your notes organised and accessible.
 
+## Live demo
+
+The browser demo is available at **[https://t-kunwer.github.io/RECALL/](https://t-kunwer.github.io/RECALL/)**.
+
 ## Features
 
 - **Add notes** – Create and save new notes.
