@@ -76,4 +76,8 @@ The goal behind Recall was to build something useful using only C while getting 
 
 ## License
 
-This project is open source. Add your preferred licence here.
+This project is open source.
+
+
+<img width="803" height="561" alt="Screenshot 2026-12-28 182435" src="https://github.com/user-attachments/assets/955d0510-1f28-4311-bfe3-d903706a4b44" />
+
